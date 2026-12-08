@@ -8,12 +8,29 @@
 
 Score your CV against a published rubric, strengthen weak bullets using only your real experience, tailor it to every role, and prepare for every interview — on the web, in your browser, or directly inside Claude and ChatGPT.
 
-[![Website](https://img.shields.io/badge/Website-cvset.io-0F172A?style=for-the-badge)](https://cvset.io)
-[![MCP Server](https://img.shields.io/badge/MCP_Server-mcp.cvset.io-2563EB?style=for-the-badge)](https://cvset.io/ai-assistants)
-[![Chrome Web Store](https://img.shields.io/badge/Chrome-Extension-059669?style=for-the-badge)](https://chromewebstore.google.com/detail/cvset-job-tracker-and-cv/mclidmjehgbobjbekkcecfgamlhjbgea)
-[![Edge Add-ons](https://img.shields.io/badge/Edge-Extension-0078D7?style=for-the-badge)](https://microsoftedge.microsoft.com/addons/detail/cvset-job-tracker-and-cv/gmfhpmkgbobcfakoojehfinpkgnjgccf)
+[![Website](https://img.shields.io/badge/Website-cvset.io-A63A28?style=for-the-badge)](https://cvset.io)
+[![MCP Server](https://img.shields.io/badge/MCP_Server-mcp.cvset.io-A63A28?style=for-the-badge)](https://cvset.io/ai-assistants)
+[![Chrome Web Store](https://img.shields.io/badge/Chrome-Extension-A63A28?style=for-the-badge)](https://chromewebstore.google.com/detail/cvset-job-tracker-and-cv/mclidmjehgbobjbekkcecfgamlhjbgea)
+[![Edge Add-ons](https://img.shields.io/badge/Edge-Extension-A63A28?style=for-the-badge)](https://microsoftedge.microsoft.com/addons/detail/cvset-job-tracker-and-cv/gmfhpmkgbobcfakoojehfinpkgnjgccf)
 
 </div>
+
+---
+
+## Start here
+
+| I want to… | Go to |
+| :--- | :--- |
+| Improve my CV and job search | [cvset.io](https://cvset.io) (free score, no account needed) |
+| Use CVSet inside Claude or ChatGPT | [mcp-guide](https://github.com/CVSet/mcp-guide) |
+| Give my AI agent job-search skills | [agent-skills](https://github.com/CVSet/agent-skills) |
+
+## For AI agents
+
+* **MCP server:** `https://mcp.cvset.io/mcp` (Streamable HTTP, OAuth sign-in)
+* **19 tools:** CV scoring, tailoring, application packs, UK job matches, tracking and learning plans
+* **Setup, tool list and example prompts:** [CVSet/mcp-guide](https://github.com/CVSet/mcp-guide)
+* **Ready-made workflows (SKILL.md):** [CVSet/agent-skills](https://github.com/CVSet/agent-skills)
 
 ---
 
@@ -23,7 +40,7 @@ Most job-search tools solve one isolated step and hand the rest back to you. CVS
 
 * **Formula-driven scoring, not an AI's opinion** — The model extracts facts and counts evidence; deterministic code computes your **Metrics & Impact** score, your overall score out of 100 across **9 weighted dimensions**, and **4 evaluator perspectives** so sub-scores never contradict the headline.
 * **Zero invention, enforced in code** — Every proposed rewrite must quote the exact CV text it replaces character-for-character, and every tailoring suggestion must quote the exact job-ad phrase it answers. Code re-verifies both quotes and silently discards anything it cannot locate. Where a figure strengthens a bullet, CVSet inserts a `[add number]` placeholder for you to supply the real number.
-* **Advice and scoring share the same rulebook** — Follow the suggestions CVSet gives you, and your score provably rises.
+* **Advice and scoring share the same rulebook** — Because suggestions and scoring use the same rules, following the suggestions raises your score.
 * **The loop closes** — Missing skills from target roles become a tracked **To-Learn List** and timeboxed **Learning Plan**. Once you learn a skill, **Skill Graduation** writes it back onto your CV with real evidence (a project, role bullet, or certificate) and re-scores your job fit for free.
 * **Plain, inclusive coaching** — Written in clear, idiom-free English designed for global and non-native speakers, with right-to-left **Persian** support alongside **English**.
 
@@ -63,7 +80,7 @@ Keep your AI chat and add CVSet's rules. Connect **Claude** (web, desktop, mobil
 * **Mock Interviews in chat or voice mode:** Practise first-call and full-interview questions one at a time with feedback grounded in your real CV results.
 * **Same account, same credits:** Assistants can never buy passes or change account details, and you can disconnect anytime from **Settings → AI assistants**.
 
-👉 [Read the AI Assistants & MCP setup guide](https://cvset.io/ai-assistants)
+👉 [Read the AI Assistants & MCP setup guide](https://cvset.io/ai-assistants) · [Setup for more clients and example prompts](https://github.com/CVSet/mcp-guide)
 
 ### Chrome & Edge Browser Extension
 
